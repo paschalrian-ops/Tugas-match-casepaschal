@@ -1,0 +1,55 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": []
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "code",
+      "execution_count": null,
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "UjkXKVOGTAuS",
+        "outputId": "a8778387-46cc-4eae-c1c5-0d06cbc47e49"
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Nama Tiket :  REGULER\n",
+            "Harga :  100000\n"
+          ]
+        }
+      ],
+      "source": [
+        "kode =\"REG\"\n",
+        "\n",
+        "match kode:\n",
+        "  case \"REG\":\n",
+        "    nama_tiket =\"REGULER\"\n",
+        "    harga = 100000\n",
+        "  case \"PREM\":\n",
+        "    nama_tiket =\"PREMIUM\"\n",
+        "    harga = 300000\n",
+        "  case \"VIP\":\n",
+        "    nama_tiket =\"VIP\"\n",
+        "    harga = 500000\n",
+        "print (\"Nama Tiket : \", nama_tiket)\n",
+        "print (\"Harga : \", harga)"
+      ]
+    }
+  ]
+}
